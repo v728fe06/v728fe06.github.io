@@ -1,0 +1,1325 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工地兄弟_城市角落里的温暖记录_真实生活影像平台</title>
+<meta name="description" content="工地兄弟官方网站，用真实镜头记录城市建设者的日常与情谊，专注原创高清视频与社区内容生态，让每一份平凡的温暖被看见。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2410c'/%3E%3Cpath d='M18 44 L32 18 L46 44 Z' fill='none' stroke='%23fff7ed' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='38' r='4' fill='%23fff7ed'/%3E%3C/svg%3E">
+<style>
+:root{
+  --amber:#c2410c;
+  --amber-deep:#9a3412;
+  --amber-soft:#fb923c;
+  --cream:#fdf6ec;
+  --cream-2:#f7ecdb;
+  --line:#e8d9c4;
+  --ink:#2b1d12;
+  --ink-soft:#6b5644;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(120,70,20,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+
+/* ===== 吸顶区 ===== */
+.sticky-top{position:sticky;top:0;z-index:100;}
+.notice{
+  background:var(--ink);
+  color:#fde7cf;
+  font-size:13px;
+  letter-spacing:.3px;
+  padding:8px 0;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;overflow:hidden;}
+.notice .tag{
+  flex:0 0 auto;background:var(--amber);color:#fff;font-size:12px;font-weight:700;
+  padding:1px 9px;border-radius:20px;letter-spacing:1px;
+}
+.notice .track{display:flex;gap:34px;white-space:nowrap;animation:scrollx 26s linear infinite;}
+.notice .track span{opacity:.92;}
+@keyframes scrollx{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+header.site{
+  background:rgba(253,246,236,.96);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 14px rgba(120,70,20,.06);
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px;}
+.nav{display:flex;align-items:center;gap:26px;height:66px;}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:1px;white-space:nowrap;}
+.brand .mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--amber),var(--amber-soft));
+  display:grid;place-items:center;color:#fff;font-size:16px;box-shadow:0 4px 12px rgba(194,65,12,.35);
+}
+.brand small{display:block;font-size:10px;font-weight:500;letter-spacing:2px;color:var(--ink-soft);line-height:1;}
+nav.links{display:flex;gap:4px;flex:1;flex-wrap:wrap;}
+nav.links a{
+  font-size:14.5px;padding:7px 12px;border-radius:8px;color:var(--ink-soft);font-weight:500;
+  transition:.18s;
+}
+nav.links a:hover{background:var(--cream-2);color:var(--amber-deep);}
+.search-box{display:flex;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:30px;padding:4px 4px 4px 14px;gap:6px;}
+.search-box input{border:none;outline:none;background:none;font-size:14px;width:150px;color:var(--ink);}
+.search-box input::placeholder{color:#b59d84;}
+.search-box button{
+  background:var(--amber);color:#fff;border-radius:20px;font-size:13px;padding:5px 14px;font-weight:600;
+}
+.search-box button:hover{background:var(--amber-deep);}
+.burger{display:none;font-size:22px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:#fff;}
+.search-msg{font-size:12.5px;color:var(--amber-deep);padding:0 22px 8px;display:none;}
+.search-msg.on{display:block;}
+
+/* ===== 首屏 ===== */
+.hero{padding:52px 0 46px;position:relative;overflow:hidden;}
+.hero::before{
+  content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(251,146,60,.20),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:6fr 4fr;gap:48px;align-items:center;position:relative;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:var(--cream-2);color:var(--amber-deep);
+  font-size:12.5px;font-weight:700;letter-spacing:1.5px;padding:5px 14px;border-radius:30px;border:1px solid var(--line);
+}
+.eyebrow i{width:6px;height:6px;background:var(--amber);border-radius:50%;display:inline-block;}
+h1{
+  font-size:clamp(30px,4.4vw,50px);line-height:1.22;letter-spacing:1px;margin:18px 0 16px;font-weight:900;
+}
+h1 em{font-style:normal;color:var(--amber);}
+.hero p.lead{font-size:16px;color:var(--ink-soft);max-width:560px;}
+.hero .btns{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;font-size:14.5px;font-weight:700;padding:11px 24px;border-radius:30px;
+  transition:.18s;
+}
+.btn.primary{background:linear-gradient(135deg,var(--amber),#e2601b);color:#fff;box-shadow:0 8px 20px rgba(194,65,12,.28);}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(194,65,12,.36);}
+.btn.ghost{border:1.5px solid var(--line);background:#fff;color:var(--ink);}
+.btn.ghost:hover{border-color:var(--amber);color:var(--amber-deep);}
+.hero-stats{display:flex;gap:30px;margin-top:36px;flex-wrap:wrap;}
+.stat b{font-size:26px;color:var(--amber-deep);display:block;line-height:1.2;font-weight:900;}
+.stat span{font-size:12.5px;color:var(--ink-soft);letter-spacing:.5px;}
+.hero-figure{position:relative;}
+.hero-figure .frame{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(120,70,20,.22);border:5px solid #fff;
+  transform:rotate(1.2deg);transition:.35s;
+}
+.hero-figure .frame:hover{transform:rotate(0) scale(1.01);}
+.hero-figure .frame img{width:100%;aspect-ratio:4/5;object-fit:cover;}
+.hero-figure .badge{
+  position:absolute;left:-16px;bottom:26px;background:#fff;border-radius:14px;padding:10px 16px;
+  box-shadow:var(--shadow);font-size:13px;font-weight:700;display:flex;align-items:center;gap:9px;
+  border:1px solid var(--line);
+}
+.hero-figure .badge u{text-decoration:none;color:var(--amber);font-size:19px;}
+
+/* ===== 通用区块 ===== */
+section{padding:46px 0;scroll-margin-top:118px;}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:28px;flex-wrap:wrap;}
+.sec-head h2{font-size:clamp(22px,2.6vw,29px);letter-spacing:.5px;font-weight:900;position:relative;padding-left:16px;}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:6px;bottom:6px;width:5px;border-radius:4px;
+  background:linear-gradient(var(--amber),var(--amber-soft));
+}
+.sec-head p{font-size:14px;color:var(--ink-soft);max-width:560px;margin-top:6px;padding-left:16px;}
+.sec-head .more{font-size:13.5px;font-weight:700;color:var(--amber-deep);border-bottom:2px solid rgba(194,65,12,.3);padding-bottom:2px;}
+.tags-row{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:26px;}
+.chip{
+  font-size:13px;padding:6px 15px;border-radius:20px;background:#fff;border:1px solid var(--line);
+  color:var(--ink-soft);font-weight:600;transition:.16s;
+}
+.chip:hover,.chip.active{background:var(--amber);color:#fff;border-color:var(--amber);}
+
+/* ===== 焦点内容 (首屏下) ===== */
+.focus-grid{display:grid;grid-template-columns:7fr 5fr;gap:26px;align-items:start;}
+.focus-main{background:#fff;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);transition:.25s;}
+.focus-main:hover{transform:translateY(-4px);box-shadow:0 20px 42px rgba(120,70,20,.16);}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.focus-main .body{padding:22px 24px 24px;}
+.kicker{font-size:12px;font-weight:800;color:var(--amber);letter-spacing:2px;}
+.focus-main h3{font-size:21px;margin:8px 0 10px;line-height:1.4;}
+.focus-main p{font-size:14px;color:var(--ink-soft);}
+.meta{display:flex;align-items:center;gap:14px;margin-top:14px;font-size:12.5px;color:#9c8a75;flex-wrap:wrap;}
+.meta b{color:var(--amber-deep);font-weight:700;}
+.focus-list{display:flex;flex-direction:column;gap:14px;}
+.focus-item{
+  background:#fff;border-radius:14px;border:1px solid var(--line);padding:16px 18px;display:flex;gap:14px;
+  box-shadow:0 4px 14px rgba(120,70,20,.05);transition:.2s;
+}
+.focus-item:hover{border-color:var(--amber-soft);transform:translateX(3px);}
+.focus-item .num{
+  flex:0 0 34px;height:34px;border-radius:10px;background:var(--cream-2);color:var(--amber-deep);
+  display:grid;place-items:center;font-weight:900;font-size:15px;
+}
+.focus-item h3{font-size:15.5px;margin-bottom:5px;line-height:1.4;}
+.focus-item p{font-size:12.8px;color:var(--ink-soft);}
+
+/* ===== 视频列表 ===== */
+.section-alt{background:linear-gradient(180deg,var(--cream-2),var(--cream));}
+.vlist{display:flex;flex-direction:column;gap:14px;}
+.vitem{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;
+  display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;transition:.2s;
+}
+.vitem:hover{border-color:var(--amber-soft);box-shadow:0 12px 28px rgba(120,70,20,.10);}
+.vitem h3{font-size:17px;margin-bottom:6px;line-height:1.45;}
+.vitem h3 .play{color:var(--amber);font-size:13px;margin-right:6px;}
+.vitem p{font-size:13.5px;color:var(--ink-soft);margin-bottom:10px;}
+.vtag{display:inline-block;font-size:11.5px;background:var(--cream-2);color:var(--amber-deep);padding:2px 9px;border-radius:12px;margin-right:6px;font-weight:600;}
+.vitem .vm{display:flex;gap:16px;font-size:12.5px;color:#9c8a75;flex-wrap:wrap;}
+.vitem .vm b{color:var(--ink);font-weight:700;}
+.vacts{display:flex;gap:8px;flex-direction:column;align-items:flex-end;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.5px;padding:6px 12px;border-radius:20px;
+  border:1px solid var(--line);background:#fff;font-weight:600;color:var(--ink-soft);transition:.16s;white-space:nowrap;
+}
+.icon-btn:hover{border-color:var(--amber);color:var(--amber-deep);}
+.icon-btn.on{background:#fff2e6;border-color:var(--amber-soft);color:var(--amber-deep);}
+
+/* ===== 关键词解析 ===== */
+.explain{background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px 36px;box-shadow:var(--shadow);}
+.explain h3{font-size:18.5px;margin:24px 0 10px;color:var(--amber-deep);display:flex;align-items:center;gap:9px;}
+.explain h3:first-of-type{margin-top:8px;}
+.explain h3 i{width:8px;height:8px;background:var(--amber);border-radius:2px;display:inline-block;transform:rotate(45deg);}
+.explain p{font-size:15px;color:#4a382a;margin-bottom:12px;text-align:justify;}
+.explain blockquote{
+  border-left:4px solid var(--amber-soft);background:var(--cream);padding:14px 20px;border-radius:0 12px 12px 0;
+  font-size:14px;color:var(--ink-soft);margin:16px 0;
+}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+.topic{
+  background:#fff;border-radius:18px;border:1px solid var(--line);overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:.25s;
+}
+.topic:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(120,70,20,.16);}
+.topic img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.topic .tb{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column;}
+.topic h3{font-size:17px;margin-bottom:8px;line-height:1.4;}
+.topic p{font-size:13px;color:var(--ink-soft);margin-bottom:14px;flex:1;}
+.state{font-size:11.5px;font-weight:700;padding:2px 10px;border-radius:12px;background:#e7f6ec;color:#1a7a42;display:inline-block;}
+.state.warm{background:#fff2e6;color:var(--amber-deep);}
+.topic ul{list-style:none;border-top:1px dashed var(--line);padding-top:12px;margin-top:4px;}
+.topic li{font-size:12.8px;color:#5d4a39;padding:4px 0;display:flex;gap:7px;align-items:flex-start;}
+.topic li::before{content:"·";color:var(--amber);font-weight:900;line-height:1;}
+
+/* ===== 作者 ===== */
+.auth-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+.author{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;gap:16px;
+  box-shadow:0 6px 18px rgba(120,70,20,.06);transition:.22s;cursor:pointer;
+}
+.author:hover{border-color:var(--amber-soft);box-shadow:0 16px 34px rgba(120,70,20,.12);transform:translateY(-3px);}
+.ava{
+  flex:0 0 58px;height:58px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#fff;
+  font-size:20px;letter-spacing:1px;
+}
+.a1{background:linear-gradient(135deg,#f97316,#c2410c);}
+.a2{background:linear-gradient(135deg,#0d9488,#0f766e);}
+.a3{background:linear-gradient(135deg,#7c6bb0,#5b4b8a);}
+.a4{background:linear-gradient(135deg,#b45309,#78350f);}
+.a5{background:linear-gradient(135deg,#be185d,#831843);}
+.a6{background:linear-gradient(135deg,#0369a1,#075985);}
+.author h3{font-size:16px;margin-bottom:4px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.author h3 span{font-size:11.5px;color:var(--amber-deep);background:var(--cream-2);padding:1px 8px;border-radius:10px;font-weight:600;}
+.author .nums{font-size:12px;color:#9c8a75;margin-bottom:8px;}
+.author .nums b{color:var(--ink);font-weight:700;}
+.author p{font-size:13px;color:var(--ink-soft);line-height:1.68;}
+
+/* ===== 评价 ===== */
+.reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;position:relative;
+  box-shadow:0 4px 12px rgba(120,70,20,.05);
+}
+.review::before{
+  content:"“";position:absolute;top:4px;right:16px;font-size:54px;color:rgba(251,146,60,.22);
+  font-family:Georgia,serif;line-height:1;
+}
+.review p{font-size:13.8px;color:#4a382a;margin-bottom:12px;position:relative;z-index:1;}
+.review .who{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink-soft);}
+.review .who b{color:var(--ink);}
+.stars{color:#f59e0b;font-size:12.5px;letter-spacing:1px;margin-bottom:8px;}
+
+/* ===== 榜单 ===== */
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.board-col{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);}
+.board-col h3{font-size:15.5px;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--line);color:var(--amber-deep);}
+.rank-row{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(232,217,196,.8);font-size:13.5px;}
+.rank-row:last-child{border-bottom:none;}
+.rank-row .r{width:20px;height:20px;border-radius:6px;background:var(--cream-2);color:var(--amber-deep);display:grid;place-items:center;font-size:11.5px;font-weight:800;flex:0 0 auto;}
+.rank-row .r.top{background:var(--amber);color:#fff;}
+.rank-row .t{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.rank-row .v{font-size:12px;color:#9c8a75;white-space:nowrap;}
+
+/* ===== 动态 & 合作 ===== */
+.news-list{display:flex;flex-direction:column;gap:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;}
+.news-row{display:grid;grid-template-columns:110px 1fr auto;gap:16px;padding:15px 22px;border-bottom:1px solid var(--line);align-items:center;font-size:14px;}
+.news-row:last-child{border-bottom:none;}
+.news-row time{color:var(--amber-deep);font-weight:700;font-size:13px;}
+.news-row b{font-weight:600;}
+.news-row .go{font-size:12px;color:#9c8a75;}
+.partner{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
+.p-card{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 12px;text-align:center;
+  font-size:13.5px;font-weight:700;color:var(--ink-soft);transition:.18s;
+}
+.p-card:hover{color:var(--amber-deep);border-color:var(--amber-soft);transform:translateY(-3px);}
+.p-card span{display:block;font-size:11px;font-weight:500;color:#a89279;margin-top:3px;}
+
+/* ===== FAQ ===== */
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;margin-bottom:10px;overflow:hidden;
+}
+details[open]{border-color:var(--amber-soft);}
+summary{
+  list-style:none;padding:15px 20px;font-size:14.5px;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:14px;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--amber);font-size:19px;font-weight:400;line-height:1;}
+details[open] summary::after{content:"−";}
+details p{font-size:13.5px;color:var(--ink-soft);padding:0 20px 16px;line-height:1.75;}
+
+/* ===== 投稿/联系 ===== */
+.cta{
+  background:linear-gradient(135deg,#2b1d12,#4a3020);border-radius:22px;padding:40px 44px;color:#fde7cf;
+  display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center;
+}
+.cta h2{font-size:26px;letter-spacing:.5px;margin-bottom:12px;}
+.cta p{font-size:14px;color:#d8c3ac;max-width:480px;}
+.cta .form{display:flex;gap:10px;flex-wrap:wrap;}
+.cta input{
+  flex:1;min-width:180px;border-radius:30px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.09);
+  color:#fff;padding:11px 18px;font-size:14px;outline:none;
+}
+.cta input::placeholder{color:#b9a490;}
+.cta input:focus{border-color:var(--amber-soft);}
+.cta .btn.primary{box-shadow:none;}
+
+/* ===== 页脚 ===== */
+footer{background:var(--ink);color:#c9b7a4;padding:46px 0 26px;font-size:13.5px;}
+.foot-grid{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:34px;margin-bottom:34px;}
+.foot-brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:#fde7cf;margin-bottom:12px;}
+.foot-brand .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(140deg,var(--amber),var(--amber-soft));display:grid;place-items:center;color:#fff;font-size:14px;}
+footer p{font-size:12.8px;line-height:1.85;color:#a9917b;}
+footer h4{font-size:14px;color:#fde7cf;margin-bottom:12px;font-weight:700;}
+footer ul{list-style:none;}
+footer li{margin-bottom:8px;font-size:12.8px;}
+footer li a:hover{color:var(--amber-soft);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.10);padding-top:18px;display:flex;justify-content:space-between;
+  gap:14px;flex-wrap:wrap;font-size:12px;color:#8d7864;
+}
+
+/* ===== 浮动按钮 & Toast ===== */
+.fab{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--amber);color:#fff;
+  display:grid;place-items:center;font-size:18px;box-shadow:0 10px 24px rgba(194,65,12,.4);z-index:90;
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.fab.on{opacity:1;pointer-events:auto;}
+.fab:hover{background:var(--amber-deep);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#fde7cf;
+  font-size:13.5px;padding:11px 22px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;white-space:nowrap;
+}
+.toast.on{opacity:1;transform:translate(-50%,0);}
+
+/* ===== 弹窗 ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(43,29,18,.55);backdrop-filter:blur(3px);z-index:300;
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.on{display:flex;}
+.modal{
+  background:var(--cream);border-radius:20px;max-width:440px;width:100%;padding:28px 30px;position:relative;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:18px;margin-bottom:14px;color:var(--amber-deep);}
+.modal p{font-size:13.8px;color:var(--ink-soft);margin-bottom:10px;}
+.modal .close{position:absolute;right:16px;top:12px;font-size:22px;color:#b59d84;}
+.modal .close:hover{color:var(--amber);}
+.modal textarea{
+  width:100%;min-height:88px;border-radius:12px;border:1px solid var(--line);padding:12px;font-family:inherit;
+  font-size:13.5px;resize:vertical;outline:none;background:#fff;
+}
+.modal textarea:focus{border-color:var(--amber-soft);}
+.modal .btn{margin-top:12px;}
+
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:34px;}
+  .hero-figure .frame img{aspect-ratio:16/11;}
+  .focus-grid{grid-template-columns:1fr;}
+  .topic-grid{grid-template-columns:1fr 1fr;}
+  .auth-grid{grid-template-columns:1fr;}
+  .board{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;padding:32px 26px;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .partner{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:760px){
+  nav.links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--cream);border-bottom:1px solid var(--line);padding:12px 18px;flex-direction:column;gap:2px;box-shadow:0 14px 26px rgba(120,70,20,.14);}
+  nav.links.open{display:flex;}
+  .nav{position:relative;}
+  .burger{display:block;}
+  .search-box{display:none;}
+  .hero-stats{gap:20px;}
+  .stat b{font-size:22px;}
+  .vitem{grid-template-columns:1fr;}
+  .vacts{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;}
+  .topic-grid{grid-template-columns:1fr;}
+  .reviews{grid-template-columns:1fr;}
+  .news-row{grid-template-columns:1fr;gap:4px;}
+  .explain{padding:24px 20px;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-figure .badge{left:8px;bottom:14px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="track">
+        <span>《工地上的暖阳》第三季第 2 集上线 · 记录城建者的真实日常</span>
+        <span>「城市角落」影像征集开启报名 · 最高 5 万元创作扶持</span>
+        <span>经典影像 4K 高清修复计划首批 36 部作品开放下载</span>
+        <span>《工地上的暖阳》第三季第 2 集上线 · 记录城建者的真实日常</span>
+        <span>「城市角落」影像征集开启报名 · 最高 5 万元创作扶持</span>
+        <span>经典影像 4K 高清修复计划首批 36 部作品开放下载</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="#top">
+          <span class="mark">兄</span>
+          <span>工地兄弟<small>GONGDI BROTHERS</small></span>
+        </a>
+        <nav class="links" id="navLinks">
+          <a href="#focus">焦点</a>
+          <a href="#videos">影像</a>
+          <a href="#explain">关键词</a>
+          <a href="#topics">专题</a>
+          <a href="#authors">创作者</a>
+          <a href="#reviews">口碑</a>
+          <a href="#news">企业动态</a>
+          <a href="#faq">帮助</a>
+        </nav>
+        <div class="search-box">
+          <input id="searchInput" type="text" placeholder="搜索影像 / 创作者 / 专题" aria-label="站内搜索">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <button class="burger" id="burger" type="button" aria-label="展开导航">☰</button>
+      </div>
+    </div>
+    <div class="search-msg wrap" id="searchMsg"></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" style="padding-top:48px;">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>官方网站 · 原创高清影像平台</span>
+        <h1>工地兄弟：让<em>每一份平凡的温暖</em>被真实记录</h1>
+        <p class="lead">作为专注城市建设者群体的视频品牌与内容平台，工地兄弟深耕工地一线影像，用专业镜头记录兄弟情谊、生活日常与城市生长，搭建值得信赖的创作者社区与内容生态。</p>
+        <div class="btns">
+          <a class="btn primary" href="#videos">▶ 观看最新影像</a>
+          <a class="btn ghost" href="#topics">浏览专题企划</a>
+          <button class="btn ghost" type="button" data-open="submitModal">成为创作者</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,280+</b><span>原创高清作品</span></div>
+          <div class="stat"><b>96.4%</b><span>用户口碑好评</span></div>
+          <div class="stat"><b>37 座</b><span>持续记录的城市</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <div class="frame">
+          <svg viewBox="0 0 640 800" role="img" aria-label="工地在黄昏下的塔吊与工人剪影主视觉" style="width:100%;aspect-ratio:4/5;display:block;">
+            <defs>
+              <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#fbbf24"/>
+                <stop offset=".5" stop-color="#f97316"/>
+                <stop offset="1" stop-color="#7c2d12"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="800" fill="url(#sky1)"/>
+            <circle cx="470" cy="230" r="86" fill="#fef3c7" opacity=".9"/>
+            <g stroke="#3f2412" stroke-width="9" fill="none" opacity=".92">
+              <path d="M120 800 V250 M120 250 H430 M120 300 L250 250 M120 300 L120 250"/>
+              <path d="M300 800 V430 M300 430 H470"/>
+              <path d="M300 470 L370 430"/>
+            </g>
+            <g fill="#2b1d12" opacity=".9">
+              <rect x="60" y="640" width="520" height="14"/>
+              <rect x="90" y="560" width="180" height="80" rx="6"/>
+              <rect x="300" y="520" width="220" height="120" rx="6"/>
+            </g>
+            <g fill="#1c120a">
+              <circle cx="150" cy="600" r="22"/>
+              <rect x="128" y="622" width="44" height="46" rx="10"/>
+              <circle cx="205" cy="612" r="20"/>
+              <rect x="186" y="632" width="38" height="36" rx="9"/>
+              <circle cx="360" cy="580" r="20"/>
+              <rect x="340" y="600" width="40" height="40" rx="9"/>
+            </g>
+            <g stroke="#fde7cf" stroke-width="3" opacity=".5">
+              <path d="M0 720 H640 M0 755 H640"/>
+            </g>
+          </svg>
+        </div>
+        <div class="badge"><u>▶</u> 本周热度 12.6 万 · 真实影像</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点内容 -->
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>焦点影像：工地兄弟的现场记录</h2>
+          <p>由官方网站编辑部精选的原创正版内容，聚焦城市建设者最真实的日常片段。</p>
+        </div>
+        <a class="more" href="#videos">全部影像 →</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <svg viewBox="0 0 800 450" role="img" aria-label="工人们在工棚里分享热饭的温情场面" style="width:100%;aspect-ratio:16/9;display:block;">
+            <defs>
+              <linearGradient id="warm1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fed7aa"/><stop offset="1" stop-color="#fb923c"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="450" fill="url(#warm1)"/>
+            <rect x="60" y="250" width="680" height="140" rx="14" fill="#a16207" opacity=".35"/>
+            <ellipse cx="400" cy="345" rx="270" ry="34" fill="#7c2d12" opacity=".25"/>
+            <g>
+              <circle cx="230" cy="230" r="46" fill="#7c2d12"/>
+              <rect x="186" y="270" width="88" height="66" rx="16" fill="#92400e"/>
+              <circle cx="380" cy="212" r="52" fill="#9a3412"/>
+              <rect x="330" y="256" width="100" height="80" rx="18" fill="#b45309"/>
+              <circle cx="540" cy="228" r="44" fill="#7c2d12"/>
+              <rect x="498" y="266" width="84" height="70" rx="15" fill="#92400e"/>
+            </g>
+            <g fill="#fef3c7" opacity=".85">
+              <rect x="250" y="300" width="90" height="14" rx="7"/>
+              <rect x="400" y="296" width="96" height="16" rx="8"/>
+              <rect x="556" y="300" width="70" height="13" rx="6"/>
+            </g>
+            <g stroke="#fff7ed" stroke-width="4" opacity=".7" fill="none">
+              <path d="M150 180 Q190 150 230 180"/>
+              <path d="M690 200 Q650 168 610 200"/>
+            </g>
+          </svg>
+          <div class="body">
+            <span class="kicker">本周焦点 · 人物纪实</span>
+            <h3>《一碗热饭》——工地兄弟之间的日常照应</h3>
+            <p>镜头跟随三位在城东片区作业的师傅，记录他们收工后围坐在工棚里分食一锅热饭的片段。没有剧本，只有热气、笑声与彼此递过来的那只碗。</p>
+            <div class="meta">
+              <span>创作者 <b>老周在现场</b></span>
+              <span>播放 <b>12.6万</b></span>
+              <span>点赞 <b class="like-num">3,842</b></span>
+              <button class="icon-btn like-btn" type="button" data-liked="0">♡ 点赞</button>
+              <button class="icon-btn" type="button" data-copy="1">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-list">
+          <article class="focus-item">
+            <span class="num">01</span>
+            <div>
+              <h3>《雨停之后》——工棚里的吉他声</h3>
+              <p>下班后的黄昏，一把旧吉他让整个工棚安静下来，这是属于工地兄弟的短暂音乐会。</p>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="num">02</span>
+            <div>
+              <h3>《第一封家书》——写给远方的孩子</h3>
+              <p>镜头对准一位父亲的手机屏幕，他说不出口的想念，全在反复修改的几行字里。</p>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="num">03</span>
+            <div>
+              <h3>《凌晨四点的粥铺》</h3>
+              <p>工地旁的早餐摊凌晨就亮起灯，一碗热粥支撑起一整天的力气，也温暖了无数赶工的人。</p>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="num">04</span>
+            <div>
+              <h3>《塔吊上的视角》</h3>
+              <p>一位老塔吊司机用镜头记录他眼中的城市，从高处看见工地兄弟如何一步步建起家园。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频区 -->
+  <section id="videos" class="section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>影像索引：值得反复观看的精品内容</h2>
+          <p>平台持续运营的原创内容库，全部为高清正版，支持收藏与分享。</p>
+        </div>
+        <a class="more" href="#topics">相关专题 →</a>
+      </div>
+
+      <div class="tags-row" id="tagRow">
+        <button class="chip active" type="button">全部</button>
+        <button class="chip" type="button">人物纪实</button>
+        <button class="chip" type="button">生活日常</button>
+        <button class="chip" type="button">创作幕后</button>
+        <button class="chip" type="button">情感故事</button>
+      </div>
+
+      <div class="vlist">
+
+        <article class="vitem">
+          <div>
+            <h3><span class="play">▶</span>《工棚里的暖光》第 8 集：兄弟们的守夜人</h3>
+            <p>夜班结束，老刘照例把每个人的保温杯灌满热水。这件小事他做了七年，镜头捕捉到他手上磨出的厚茧。</p>
+            <div class="vtag">人物纪实</div><div class="vtag">工地日常</div><div class="vtag">真实记录</div>
+            <div class="vm"><span>创作者 <b>老周在现场</b></span><span>播放 <b>8.9万</b></span><span>收藏 <b class="fav-num">2,103</b></span></div>
+          </div>
+          <div class="vacts">
+            <button class="icon-btn like-btn" type="button" data-liked="0">♡ <span>点赞</span></button>
+            <button class="icon-btn fav-btn" type="button" data-faved="0">☆ <span>收藏</span></button>
+            <button class="icon-btn" type="button" data-copy="1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="vitem">
+          <div>
+            <h3><span class="play">▶</span>《一碗面两个人吃》——收工后的半小时</h3>
+            <p>两个不同工种的师傅共用一个搪瓷碗，你一口我一口，把一天的疲惫吃进了热气里。</p>
+            <div class="vtag">生活日常</div><div class="vtag">温暖</div><div class="vtag">原创</div>
+            <div class="vm"><span>创作者 <b>小何的镜头</b></span><span>播放 <b>6.2万</b></span><span>收藏 <b class="fav-num">1,486</b></span></div>
+          </div>
+          <div class="vacts">
+            <button class="icon-btn like-btn" type="button" data-liked="0">♡ <span>点赞</span></button>
+            <button class="icon-btn fav-btn" type="button" data-faved="0">☆ <span>收藏</span></button>
+            <button class="icon-btn" type="button" data-copy="1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="vitem">
+          <div>
+            <h3><span class="play">▶</span>《修水管的第七年》——一个师傅的手艺与坚持</h3>
+            <p>从学徒到带班，他把工具箱整理得像手术台。片中他演示了三种管线接口的正确做法，干货满满。</p>
+            <div class="vtag">实用技巧</div><div class="vtag">教程干货</div><div class="vtag">匠心</div>
+            <div class="vm"><span>创作者 <b>工地老陈</b></span><span>播放 <b>5.5万</b></span><span>收藏 <b class="fav-num">3,002</b></span></div>
+          </div>
+          <div class="vacts">
+            <button class="icon-btn like-btn" type="button" data-liked="0">♡ <span>点赞</span></button>
+            <button class="icon-btn fav-btn" type="button" data-faved="0">☆ <span>收藏</span></button>
+            <button class="icon-btn" type="button" data-copy="1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="vitem">
+          <div>
+            <h3><span class="play">▶</span>《拍下兄弟们的第 1000 天》——创作幕后全记录</h3>
+            <p>导演小何公开了自己三年来的拍摄手记：如何在尘土飞扬的现场找到干净的构图与真实的笑。</p>
+            <div class="vtag">创作幕后</div><div class="vtag">影像手记</div>
+            <div class="vm"><span>创作者 <b>小何的镜头</b></span><span>播放 <b>4.7万</b></span><span>收藏 <b class="fav-num">986</b></span></div>
+          </div>
+          <div class="vacts">
+            <button class="icon-btn like-btn" type="button" data-liked="0">♡ <span>点赞</span></button>
+            <button class="icon-btn fav-btn" type="button" data-faved="0">☆ <span>收藏</span></button>
+            <button class="icon-btn" type="button" data-copy="1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="vitem">
+          <div>
+            <h3><span class="play">▶</span>《爸爸的工牌》——一封读给孩子听的信</h3>
+            <p>他把工牌擦了又擦，对着镜头念出给女儿的信。整段没有配乐，只有风声和他略微发抖的声音。</p>
+            <div class="vtag">情感故事</div><div class="vtag">亲子成长</div><div class="vtag">治愈影像</div>
+            <div class="vm"><span>创作者 <b>阿梅纪录</b></span><span>播放 <b>9.8万</b></span><span>收藏 <b class="fav-num">4,120</b></span></div>
+          </div>
+          <div class="vacts">
+            <button class="icon-btn like-btn" type="button" data-liked="0">♡ <span>点赞</span></button>
+            <button class="icon-btn fav-btn" type="button" data-faved="0">☆ <span>收藏</span></button>
+            <button class="icon-btn" type="button" data-copy="1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="vitem">
+          <div>
+            <h3><span class="play">▶</span>《城市长高的时候》——航拍下的建设者们</h3>
+            <p>从地面到云端，镜头用一组延时画面记录一栋楼从打桩到封顶，以及那些在楼里留下汗水的面孔。</p>
+            <div class="vtag">城市探索</div><div class="vtag">航拍</div><div class="vtag">行业观察</div>
+            <div class="vm"><span>创作者 <b>高空视角</b></span><span>播放 <b>7.1万</b></span><span>收藏 <b class="fav-num">2,654</b></span></div>
+          </div>
+          <div class="vacts">
+            <button class="icon-btn like-btn" type="button" data-liked="0">♡ <span>点赞</span></button>
+            <button class="icon-btn fav-btn" type="button" data-faved="0">☆ <span>收藏</span></button>
+            <button class="icon-btn" type="button" data-copy="1">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section id="explain">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>关键词解析：我们为什么记录这些影像</h2>
+          <p>从工地兄弟的日常出发，理解真实影像的价值与这个内容生态的底色。</p>
+        </div>
+      </div>
+
+      <div class="explain">
+        <h3><i></i>一、真实的现场，比任何剧本都有力量</h3>
+        <p>工地兄弟这个视频品牌从诞生起就只做一件事：把镜头对准真实的人。城市里的建设者数量庞大，却常常在城市叙事中缺席。我们不做夸张的渲染，也不人为制造冲突，而是用长时间蹲点、跟拍与访谈，把一天当中最普通的片段保留下来——递过去的搪瓷碗、下雨天共享的一把伞、收工后在台阶上吹的口琴。作为一家持续运营的官方网站，我们相信真实本身就是最强的表达，观众愿意为真诚停留，也愿意为真诚点赞、收藏和转发。</p>
+        <p>在内容选题上，平台坚持原创正版，所有影像均取得拍摄对象的知情同意，并尽量保留方言原声与现场环境音。高清画质只是基础，更重要的是让每一个出现在画面里的人都保有尊严与主体性。工地兄弟不是被凝视的对象，而是讲述者本身。这种谨慎的态度，让我们的影像库在三年内积累了上千部作品，也把口碑一点点做起来。</p>
+
+        <h3><i></i>二、社区与创作者，让温暖持续流动</h3>
+        <p>单部作品的影响力是有限的，真正让内容生态活起来的是社区。平台设有创作者成长机制：新人可以上传自己的第一段作品，获得剪辑模板、字幕工具与选题建议；成熟创作者可以申请「城市角落」扶持计划，获得拍摄设备与推广资源。我们也在每个季度举办影像征集比赛，鼓励更多人拿起手机记录身边的工地兄弟、外卖骑手、清洁工与夜市摊主。报名方式简单，评审标准公开，获奖作品会在官方网站首页重点展示。</p>
+        <p>这样的社区氛围吸引了越来越多不同背景的创作者：有常年在一线的工长，有学纪录片的学生，也有拍亲子影像的年轻父母。他们题材不同、视角各异，却共同构成了一种多元而包容的内容气质。平台希望成为用户首选的真实影像入口，也希望用持续的陪伴，让更多人相信平凡生活值得被认真记录。</p>
+
+        <blockquote>我们并不追求每一帧都完美，只希望每一个被记录的人，都能在画面里被好好地看见。——工地兄弟内容编辑部</blockquote>
+
+        <h3><i></i>三、从影像到行动：社会责任与行业观察</h3>
+        <p>影像之外，工地兄弟也在做更实际的连接。平台与多家公益机构和建筑企业合作，把影像中的需求转化为具体行动：为高温作业的班组募集防暑物资，为工友子女提供暑期影像课堂，为工地的安全培训制作系列短片。这些内容不追热点，却最能体现一个品牌的底色。我们始终认为，企业的影响力不只体现在播放量上，更体现在是否真正关心过镜头里的人。</p>
+        <p>同时，平台也做行业观察栏目，用数据与访谈讨论建筑工人的职业健康、技能培训与城市融入等议题。这些内容专业但不说教，用具体的案例、清晰的图表与一线的声音，把复杂问题讲明白。对普通观众来说，这是一次理解城市运转的机会；对行业伙伴来说，这是一个值得信赖的交流平台。深耕垂直领域、坚持品质与匠心，是工地兄弟长期的方向，也是我们与用户之间的约定。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题 -->
+  <section id="topics" class="section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>专题企划：把散落的故事连成线</h2>
+          <p>围绕工地兄弟的生活半径，推出系列化的精品内容企划，持续更新中。</p>
+        </div>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic">
+          <svg viewBox="0 0 640 400" role="img" aria-label="工棚内一张长桌旁围坐的工人专题封面" style="width:100%;aspect-ratio:16/10;display:block;">
+            <rect width="640" height="400" fill="#fde7cf"/>
+            <rect x="40" y="230" width="560" height="120" rx="12" fill="#c2410c" opacity=".25"/>
+            <circle cx="170" cy="190" r="40" fill="#9a3412"/>
+            <rect x="130" y="228" width="80" height="80" rx="16" fill="#c2410c" opacity=".7"/>
+            <circle cx="320" cy="176" r="46" fill="#7c2d12"/>
+            <rect x="274" y="220" width="92" height="90" rx="18" fill="#b45309" opacity=".8"/>
+            <circle cx="470" cy="192" r="38" fill="#9a3412"/>
+            <rect x="432" y="228" width="76" height="82" rx="15" fill="#c2410c" opacity=".65"/>
+            <rect x="100" y="300" width="440" height="14" rx="7" fill="#7c2d12" opacity=".35"/>
+          </svg>
+          <div class="tb">
+            <span class="state">连载中 · 已更新 8 集</span>
+            <h3>《工棚里的一百顿饭》</h3>
+            <p>跟拍不同工地的晚餐现场，看一锅热菜如何把来自五湖四海的人变成兄弟。</p>
+            <ul>
+              <li>第 8 集：冬至那天的饺子</li>
+              <li>第 7 集：湖南师傅的剁椒与米饭</li>
+              <li>第 6 集：加班到十点的宵夜摊</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="topic">
+          <svg viewBox="0 0 640 400" role="img" aria-label="塔吊与天光剪影风格的专题配图" style="width:100%;aspect-ratio:16/10;display:block;">
+            <defs><linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#134e4a"/></linearGradient></defs>
+            <rect width="640" height="400" fill="url(#sky2)"/>
+            <circle cx="500" cy="110" r="52" fill="#fde7cf" opacity=".85"/>
+            <g stroke="#fde7cf" stroke-width="6" fill="none" opacity=".75">
+              <path d="M150 400 V120 M150 120 H430 M150 170 L260 120 M430 120 V210"/>
+              <path d="M260 400 V250 M260 250 H380"/>
+            </g>
+            <rect x="60" y="330" width="520" height="10" fill="#fde7cf" opacity=".35"/>
+          </svg>
+          <div class="tb">
+            <span class="state warm">连载中 · 已更新 5 集</span>
+            <h3>《在城市高处看自己》</h3>
+            <p>邀请塔吊司机、外墙作业者讲述他们眼中的城市，以及在高处工作时的心情。</p>
+            <ul>
+              <li>第 5 集：我在这栋楼顶看过三次日出</li>
+              <li>第 4 集：风声最大的那天</li>
+              <li>第 3 集：给家的方向拍张照</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="topic">
+          <svg viewBox="0 0 640 400" role="img" aria-label="手艺工具与打磨痕迹的专题封面插画" style="width:100%;aspect-ratio:16/10;display:block;">
+            <rect width="640" height="400" fill="#f5e9d6"/>
+            <g fill="none" stroke="#a16207" stroke-width="9" stroke-linecap="round">
+              <path d="M90 300 L220 170"/>
+              <path d="M220 170 L250 140"/>
+              <circle cx="250" cy="140" r="24"/>
+            </g>
+            <g fill="#c2410c" opacity=".75">
+              <rect x="300" y="130" width="250" height="26" rx="13"/>
+              <rect x="320" y="180" width="200" height="26" rx="13" opacity=".75"/>
+              <rect x="340" y="230" width="160" height="26" rx="13" opacity=".55"/>
+            </g>
+            <rect x="300" y="320" width="280" height="12" rx="6" fill="#92400e" opacity=".4"/>
+          </svg>
+          <div class="tb">
+            <span class="state">连载中 · 已更新 6 集</span>
+            <h3>《手上的功夫》</h3>
+            <p>关于手艺的短纪录片系列，记录砌筑、抹灰、水管与电焊背后的经验与坚持。</p>
+            <ul>
+              <li>第 6 集：砌一面垂直的墙需要多久</li>
+              <li>第 5 集：老师傅的三把抹刀</li>
+              <li>第 4 集：焊接时的光有多亮</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者 -->
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>创作者矩阵：真实影像背后的记录者</h2>
+          <p>平台签约与活跃创作者名录，他们用不同视角共同支撑起这个内容生态。</p>
+        </div>
+        <a class="more" href="#submitModal" data-open="submitModal">申请入驻 →</a>
+      </div>
+
+      <div class="auth-grid">
+        <article class="author" data-author="老周在现场|人物纪实 · 工地日常|七年跟拍经验，长期驻守城东片区工地，作品以人物的自然状态与生活细节见长，坚持不摆拍、不干预的拍摄原则。" tabindex="0">
+          <div class="ava a1">周</div>
+          <div>
+            <h3>老周在现场 <span>签约创作者</span></h3>
+            <div class="nums">作品 <b>186</b> · 粉丝 <b>24.3万</b> · 擅长 人物纪实</div>
+            <p>七年跟拍经验，长期驻守城东片区工地。他习惯在收工时按下录制键，让镜头自然融入现场，作品以真实细节和克制的情绪见长，是平台口碑最高的记录者之一。</p>
+          </div>
+        </article>
+
+        <article class="author" data-author="小何的镜头|创作幕后 · 影像教学|从广告摄影转做纪录片，擅长在杂乱环境中找到秩序感，开设的剪辑公开课累计播放超过百万。" tabindex="0">
+          <div class="ava a2">何</div>
+          <div>
+            <h3>小何的镜头 <span>影像导师</span></h3>
+            <div class="nums">作品 <b>142</b> · 粉丝 <b>18.9万</b> · 擅长 创作幕后</div>
+            <p>从广告摄影转做纪录片，擅长在杂乱环境里找到干净构图。她开设的剪辑公开课累计播放超过百万，主张先学会看，再学会拍，帮助许多新人完成第一部作品。</p>
+          </div>
+        </article>
+
+        <article class="author" data-author="工地老陈|实用技巧 · 教程干货|三十年工龄的带班师傅，把经验拍成短视频，讲清接口、坡度和安全细节。" tabindex="0">
+          <div class="ava a4">陈</div>
+          <div>
+            <h3>工地老陈 <span>技能作者</span></h3>
+            <div class="nums">作品 <b>98</b> · 粉丝 <b>11.2万</b> · 擅长 实用技巧</div>
+            <p>三十年工龄的带班师傅，把手上经验拍成一分钟短片。他讲接口、讲坡度、讲安全，语速不快却句句实在，被年轻工友称为最靠谱的免费师傅，作品收藏率常年居前。</p>
+          </div>
+        </article>
+
+        <article class="author" data-author="阿梅纪录|情感故事 · 亲子成长|自由纪录片导演，关注家庭与城乡之间的情感连接，作品多次入围影展。" tabindex="0">
+          <div class="ava a5">梅</div>
+          <div>
+            <h3>阿梅纪录 <span>签约创作者</span></h3>
+            <div class="nums">作品 <b>76</b> · 粉丝 <b>15.6万</b> · 擅长 情感故事</div>
+            <p>自由纪录片导演，关注家庭与城乡之间的情感连接。她的影片常从一个物件出发，讲一段克制的关系，画面安静、情绪饱满，作品曾多次入围国内影展并在官网首发。</p>
+          </div>
+        </article>
+
+        <article class="author" data-author="高空视角|城市探索 · 航拍记录|无人机飞手，为多个城市更新项目做影像存档，用延时记录建筑的成长。" tabindex="0">
+          <div class="ava a6">高</div>
+          <div>
+            <h3>高空视角 <span>城市作者</span></h3>
+            <div class="nums">作品 <b>124</b> · 粉丝 <b>9.8万</b> · 擅长 城市探索</div>
+            <p>专业无人机飞手，为多个城市更新项目做影像存档。他习惯把镜头对准建筑从打桩到封顶的全过程，用延时画面呈现城市生长的节奏，也记录下每个阶段忙碌的身影。</p>
+          </div>
+        </article>
+
+        <article class="author" data-author="夜班小郑|生活日常 · 治愈影像|白天在工地，夜里剪片，用手机记录宿舍楼里的琐碎与温暖。" tabindex="0">
+          <div class="ava a3">郑</div>
+          <div>
+            <h3>夜班小郑 <span>新锐创作者</span></h3>
+            <div class="nums">作品 <b>57</b> · 粉丝 <b>6.4万</b> · 擅长 生活日常</div>
+            <p>白天在工地干活，夜里用手机剪片，素材多来自宿舍楼与食堂。他的作品不追求精致，却总能记录到兄弟间真实的玩笑与照应，是平台新人榜上的常客，成长速度很快。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价 + 榜单 -->
+  <section id="reviews" class="section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>用户口碑与内容榜单</h2>
+          <p>来自社区的真实反馈，以及平台每周更新的热度、新人、口碑榜单。</p>
+        </div>
+      </div>
+
+      <div class="reviews">
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>看《一碗热饭》的时候眼眶有点湿。我自己也在工地干过几年，那种互相分一口吃的默契，真的只有经历过才懂。感谢这个平台把这些记录下来。</p>
+          <div class="who">— <b>西北焦工</b> · 结构班组</div>
+        </article>
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>剪辑很克制，配乐几乎不抢戏，让我能安静地看完整个故事。作为学纪录片的学生，我在这个官方网站上找到很多可以学习的处理方式。</p>
+          <div class="who">— <b>橘子汽水</b> · 广播电视专业学生</div>
+        </article>
+        <article class="review">
+          <div class="stars">★★★★☆</div>
+          <p>内容很好，希望能多一些技术类教程。老陈的修水管那集我反复看了三遍，讲得比我在培训班听的还清楚，建议多出这种干货。</p>
+          <div class="who">— <b>阿健的日常</b> · 水电工</div>
+        </article>
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>给孩子看过《爸爸的工牌》，他第一次认真问我爸爸平时在做什么。影像的力量就在这里，能让一个家庭重新开始对话，很温暖。</p>
+          <div class="who">— <b>木木妈妈</b> · 社区用户</div>
+        </article>
+        <article class="review">
+          <div class="stars">★★★★☆</div>
+          <p>专题企划做得有体系，一集一集跟着看很过瘾。唯一建议是更新速度可以再快一点，等《工棚里的一百顿饭》新一集等得有点久。</p>
+          <div class="who">— <b>夜跑的老许</b> · 长期观众</div>
+        </article>
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>投稿流程很顺畅，提交后一周就收到了编辑部反馈，还给了一段很详细的修改建议。作为新人，这种被认真对待的感觉比流量更珍贵。</p>
+          <div class="who">— <b>小城拍拍</b> · 新人创作者</div>
+        </article>
+      </div>
+
+      <div style="height:30px"></div>
+
+      <div class="board">
+        <div class="board-col">
+          <h3>本周热度榜</h3>
+          <div class="rank-row"><span class="r top">1</span><span class="t">《一碗热饭》</span><span class="v">12.6万</span></div>
+          <div class="rank-row"><span class="r top">2</span><span class="t">《爸爸的工牌》</span><span class="v">9.8万</span></div>
+          <div class="rank-row"><span class="r top">3</span><span class="t">《工棚里的暖光》第8集</span><span class="v">8.9万</span></div>
+          <div class="rank-row"><span class="r">4</span><span class="t">《城市长高的时候》</span><span class="v">7.1万</span></div>
+          <div class="rank-row"><span class="r">5</span><span class="t">《一碗面两个人吃》</span><span class="v">6.2万</span></div>
+        </div>
+        <div class="board-col">
+          <h3>新人榜</h3>
+          <div class="rank-row"><span class="r top">1</span><span class="t">夜班小郑</span><span class="v">+2.1万粉</span></div>
+          <div class="rank-row"><span class="r top">2</span><span class="t">城西阿力</span><span class="v">+1.6万粉</span></div>
+          <div class="rank-row"><span class="r top">3</span><span class="t">雨天拍摄组</span><span class="v">+1.2万粉</span></div>
+          <div class="rank-row"><span class="r">4</span><span class="t">小城的工地日记</span><span class="v">+9,800粉</span></div>
+          <div class="rank-row"><span class="r">5</span><span class="t">老李的午饭时间</span><span class="v">+7,400粉</span></div>
+        </div>
+        <div class="board-col">
+          <h3>口碑榜</h3>
+          <div class="rank-row"><span class="r top">1</span><span class="t">老周在现场</span><span class="v">9.8 分</span></div>
+          <div class="rank-row"><span class="r top">2</span><span class="t">阿梅纪录</span><span class="v">9.7 分</span></div>
+          <div class="rank-row"><span class="r top">3</span><span class="t">工地老陈</span><span class="v">9.6 分</span></div>
+          <div class="rank-row"><span class="r">4</span><span class="t">小何的镜头</span><span class="v">9.5 分</span></div>
+          <div class="rank-row"><span class="r">5</span><span class="t">高空视角</span><span class="v">9.3 分</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>企业动态与合作伙伴</h2>
+          <p>官方网站定期发布的官方信息，以及与我们共同推动真实影像的伙伴机构。</p>
+        </div>
+      </div>
+
+      <div class="news-list">
+        <div class="news-row">
+          <time>2026-11-26</time>
+          <div><b>《工棚里的一百顿饭》第 8 集上线</b> · 冬至特别篇，跟拍三个工地的晚餐现场</div>
+          <span class="go">查看 →</span>
+        </div>
+        <div class="news-row">
+          <time>2026-11-18</time>
+          <div><b>「城市角落」影像征集开启报名</b> · 面向所有创作者，最高 5 万元创作扶持</div>
+          <span class="go">报名 →</span>
+        </div>
+        <div class="news-row">
+          <time>2026-11-09</time>
+          <div><b>高清修复计划首批 36 部作品开放</b> · 经典工地影像以 4K 版本重新上线</div>
+          <span class="go">下载 →</span>
+        </div>
+        <div class="news-row">
+          <time>2026-10-30</time>
+          <div><b>工地防暑公益影像角落地六城</b> · 与企业伙伴共建 12 个线下放映点</div>
+          <span class="go">了解 →</span>
+        </div>
+      </div>
+
+      <div style="height:26px"></div>
+
+      <div class="partner">
+        <div class="p-card">筑城建设<span>战略合作伙伴</span></div>
+        <div class="p-card">晨光公益<span>公益合作机构</span></div>
+        <div class="p-card">城南影像学院<span>人才共建</span></div>
+        <div class="p-card">安心劳务<span>内容支持</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>常见问题：关于观看、投稿与创作</h2>
+          <p>整理自社区高频提问，帮助新用户更快了解平台的运作方式。</p>
+        </div>
+      </div>
+
+      <details open>
+        <summary>平台上的影像可以免费观看吗？</summary>
+        <p>绝大部分原创影像可以免费高清观看，仅少量院线级或联合出品作品需授权后下载。所有内容均为正版授权，标注来源后可分享链接。</p>
+      </details>
+      <details>
+        <summary>我没有专业设备，可以用手机投稿吗？</summary>
+        <p>可以。平台有超过四成作品来自手机拍摄。我们更看重内容是否真实、有没有具体的细节和人物关系，设备并不是门槛，编辑部也会给出剪辑与收音建议。</p>
+      </details>
+      <details>
+        <summary>如何参加「城市角落」影像征集？</summary>
+        <p>在企业动态中找到报名入口，填写基本信息并上传 30 秒以上的作品片段即可。评审分为内容真实性、叙事完成度与画面完成度三项，结果会在官方网站公示。</p>
+      </details>
+      <details>
+        <summary>拍摄工地题材需要注意什么？</summary>
+        <p>必须取得拍摄对象与现场管理方的知情同意，遵守安全规范，佩戴必要防护装备。平台禁止发布未获同意的人物肖像内容，也不鼓励任何形式的摆拍和干预。</p>
+      </details>
+      <details>
+        <summary>投稿后多久能收到反馈？</summary>
+        <p>一般在 7 个工作日内给出初审结果。若进入复审，编辑会通过站内信联系创作者沟通修改方向，整个流程公开透明，评审标准可在创作指南中查看。</p>
+      </details>
+      <details>
+        <summary>平台如何保护创作者权益？</summary>
+        <p>所有上线作品均签署授权协议，明确播放分成与二次使用范围。平台提供原创存证与侵权投诉通道，发现搬运或盗用会第一时间下架并协助维权。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section id="submitModal" style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta" id="submit">
+        <div>
+          <h2>把你的第一段影像交给我们</h2>
+          <p>无论你拍的是工棚、早餐摊，还是下班路上的一段光，只要足够真实，都值得被看见。留下邮箱，编辑部会发送创作指南与投稿入口。</p>
+        </div>
+        <div>
+          <div class="form">
+            <input id="subEmail" type="email" placeholder="你的常用邮箱" aria-label="投稿邮箱">
+            <button class="btn primary" id="subBtn" type="button">获取投稿指南</button>
+          </div>
+          <p style="margin-top:12px;font-size:12px;color:#b9a490;">已有 3,200+ 位创作者从这里开始记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="mark">兄</span> 工地兄弟</div>
+        <p>工地兄弟官方网站，专注城市建设者群体的真实影像记录。我们坚持原创正版、高清专业，用持续运营的内容生态连接创作者与观众，让平凡的温暖拥有长久的力量。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#focus">焦点影像</a></li>
+          <li><a href="#videos">影像索引</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#explain">品牌故事</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共创</h4>
+        <ul>
+          <li><a href="#submit" data-open="submitModal">投稿入口</a></li>
+          <li><a href="#submit" data-open="submitModal">创作者入驻</a></li>
+          <li><a href="#submit" data-open="feedbackModal">意见反馈</a></li>
+          <li><a href="#submit" data-open="feedbackModal">内容举报</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 工地兄弟 版权所有 · 持续运营中</span>
+      <span>原创正版 · 高清影像 · 值得信赖的内容平台</span>
+      <span>备案号：虚拟演示备案 2026-0001 号</span>
+    </div>
+  </div>
+</footer>
+
+<button class="fab" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="feedbackModal">
+  <div class="modal">
+    <button class="close" type="button" data-close="feedbackModal">×</button>
+    <h3>意见反馈 / 内容举报</h3>
+    <p>请描述你遇到的问题，我们会在 3 个工作日内处理。</p>
+    <textarea id="feedbackText" placeholder="例如：某个视频的画面与标题不符 / 希望增加更多教程内容……"></textarea>
+    <button class="btn primary" id="feedbackSubmit" type="button">提交反馈</button>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModalBox">
+  <div class="modal">
+    <button class="close" type="button" data-close="submitModalBox">×</button>
+    <h3>申请成为创作者</h3>
+    <p>留下你的昵称与擅长方向，编辑部会通过站内信与你联系，并提供拍摄与剪辑指南。</p>
+    <textarea id="creatorText" placeholder="昵称 / 擅长方向 / 想记录的主题"></textarea>
+    <button class="btn primary" id="creatorSubmit" type="button">提交申请</button>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal">
+  <div class="modal">
+    <button class="close" type="button" data-close="authorModal">×</button>
+    <h3 id="authorModalTitle">创作者</h3>
+    <p id="authorModalDesc"></p>
+    <button class="btn primary" type="button" data-close="authorModal">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    navLinks.classList.toggle('open');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ navLinks.classList.remove('open'); }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchMsg = document.getElementById('searchMsg');
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      searchMsg.textContent = '请输入关键词后再搜索，例如「热饭」「老周」「塔吊」。';
+      searchMsg.classList.add('on');
+      return;
+    }
+    var pool = ['一碗热饭','工棚里的暖光','爸爸的工牌','工地老陈','城市长高的时候','一场雨后的吉他声','创作者矩阵','专题企划'];
+    var hit = pool.filter(function(t){ return t.indexOf(q) !== -1 || q.indexOf(t) !== -1; });
+    if(hit.length){
+      searchMsg.textContent = '找到 ' + hit.length + ' 条相关内容：' + hit.slice(0,3).join('、') + (hit.length>3?' 等':'') + '。';
+    }else{
+      searchMsg.textContent = '暂未找到「' + q + '」相关内容，试试「工棚」「温暖」「记录」等关键词。';
+    }
+    searchMsg.classList.add('on');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ doSearch(); } });
+
+  /* 标签筛选 */
+  var tagRow = document.getElementById('tagRow');
+  tagRow.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    Array.prototype.forEach.call(tagRow.querySelectorAll('.chip'), function(c){ c.classList.remove('active'); });
+    chip.classList.add('active');
+    var cat = chip.textContent.trim();
+    var items = document.querySelectorAll('.vitem');
+    var count = 0;
+    Array.prototype.forEach.call(items, function(it){
+      var tags = Array.prototype.slice.call(it.querySelectorAll('.vtag')).map(function(t){ return t.textContent.trim(); });
+      var show = (cat === '全部') || tags.indexOf(cat) !== -1;
+      it.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    toast(cat === '全部' ? '已显示全部影像' : '已筛选「' + cat + '」共 ' + count + ' 条');
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var liked = like.dataset.liked === '1';
+      like.dataset.liked = liked ? '0' : '1';
+      like.classList.toggle('on', !liked);
+      var wrap = like.closest('.vitem') || like.closest('.body') || like.closest('article');
+      var numEl = wrap ? wrap.querySelector('.like-num') : null;
+      if(numEl){
+        var n = parseInt(numEl.textContent.replace(/,/g,''),10) || 0;
+        n = liked ? n - 1 : n + 1;
+        numEl.textContent = n.toLocaleString('en-US');
+      }
+      toast(liked ? '已取消点赞' : '感谢你的点赞，温暖 +1');
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var faved = fav.dataset.faved === '1';
+      fav.dataset.faved = faved ? '0' : '1';
+      fav.classList.toggle('on', !faved);
+      fav.querySelector('span').textContent = faved ? '收藏' : '已收藏';
+      var wrap2 = fav.closest('.vitem');
+      var numEl2 = wrap2 ? wrap2.querySelector('.fav-num') : null;
+      if(numEl2){
+        var m = parseInt(numEl2.textContent.replace(/,/g,''),10) || 0;
+        m = faved ? m - 1 : m + 1;
+        numEl2.textContent = m.toLocaleString('en-US');
+      }
+      toast(faved ? '已取消收藏' : '已加入收藏夹');
+      return;
+    }
+  });
+
+  /* 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-copy]');
+    if(!btn) return;
+    var fake = 'https://example.com/video/' + Math.random().toString(36).slice(2,8);
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(fake).then(function(){ toast('链接已复制，快分享给朋友吧'); }).catch(function(){ toast('复制失败，请手动分享'); });
+    }else{
+      toast('链接已生成，可手动复制分享');
+    }
+  });
+
+  /* 弹窗控制 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('on');
+  }
+  document.addEventListener('click', function(e){
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      e.preventDefault();
+      openModal(opener.getAttribute('data-open'));
+      return;
+    }
+    var closer = e.target.closest('[data-close]');
+    if(closer){
+      document.getElementById(closer.getAttribute('data-close')).classList.remove('on');
+      return;
+    }
+    if(e.target.classList.contains('modal-mask')){
+      e.target.classList.remove('on');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      Array.prototype.forEach.call(document.querySelectorAll('.modal-mask.on'), function(m){ m.classList.remove('on'); });
+    }
+  });
+
+  /* 反馈提交 */
+  document.getElementById('feedbackSubmit').addEventListener('click', function(){
+    var t = document.getElementById('feedbackText').value.trim();
+    if(!t){ toast('请先填写反馈内容'); return; }
+    document.getElementById('feedbackText').value = '';
+    document.getElementById('feedbackModal').classList.remove('on');
+    toast('反馈已提交，感谢你帮助我们改进');
+  });
+
+  /* 创作者申请 */
+  document.getElementById('creatorSubmit').addEventListener('click', function(){
+    var t = document.getElementById('creatorText').value.trim();
+    if(!t){ toast('请填写昵称与擅长方向'); return; }
+    document.getElementById('creatorText').value = '';
+    document.getElementById('submitModalBox').classList.remove('on');
+    toast('申请已收到，编辑部将在 7 个工作日内联系你');
+  });
+
+  /* 邮箱投稿 */
+  document.getElementById('subBtn').addEventListener('click', function(){
+    var v = document.getElementById('subEmail').value.trim();
+    if(!v || v.indexOf('@') === -1){ toast('请输入有效的邮箱地址'); return; }
+    document.getElementById('subEmail').value = '';
+    toast('投稿指南已发送，请查收邮箱');
+  });
+
+  /* 作者信息弹窗 */
+  document.addEventListener('click', function(e){
+    var card = e.target.closest('.author');
+    if(!card) return;
+    var d = (card.getAttribute('data-author') || '').split('|');
+    document.getElementById('authorModalTitle').textContent = d[0] || '创作者';
+    document.getElementById('authorModalDesc').textContent = (d[1] ? '擅长：' + d[1] + '。' : '') + (d[2] || '');
+    openModal('authorModal');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('author')){
+      document.activeElement.click();
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('on', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
